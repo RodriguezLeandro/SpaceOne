@@ -24,3 +24,5 @@ Thumbs.db
 
 # Unity crash/debug
 sysinfo.txt
+.vsconfig
+*.csproj.user
